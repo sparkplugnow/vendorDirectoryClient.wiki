@@ -12,11 +12,12 @@ For the Front-end/client-side of the application, we intend to use [React JS](ht
 The high level features for the Vendor directory are listed in the following section;
 
 ***
-1. A Sign-up page for Vendors - A large form should be made available to enable new vendors register on the platform
-2. A login page for vendors
-3. A high level permissions/authorization setup for the admin. The rights should be super, such that the admin should be able to verify,add and remove vendors.
-4. Clients/users should be able to gain access to the site without authorization or login-in - they should be able to view a list of vendors on visiting the dash board of the web app for the first time. However, if they request for a service, they should then be prompted to provide their details by registering
-5. The dash board should display a list of vendors with a search bar to enable users search for available services. There should also be a button that leads to each vendor's profile page component. this would enable users to rate, comment on a vendor, make appointments and be able to add vendors to their lists of favorites.  
+1. A Sign-up page for Vendors - A form should be made available to enable new vendors register on the platform
+2. A login page for vendors - For already registered vendors on the platform
+3. A high level permissions/authorization setup for the admin. The rights should be super; such that the admin should be able to verify,add and remove vendors.
+4. Clients/users should be able to gain access to the site without authorization or login-in. They should be able to view a list of vendors on visiting the dash board of the web app for the first time. However, if they request for a service or make a booking, they should then be prompted to provide their details by registering.
+5. The dash board should display a list of vendors with a search bar to enable users search for available services. 
+6. There should also be a button that leads to each vendor's profile page component. This would enable users to rate, comment on a vendor, make appointments and be able to add vendors to their lists of favorites vendors.  
 
 
  
